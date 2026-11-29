@@ -2,7 +2,6 @@
 class Diskwise < Formula
   desc "See where your disk space went, and what is safe to clear"
   homepage "https://github.com/valerio86/diskwise"
-  version "0.1.0"
   license "MIT"
 
   on_macos do
