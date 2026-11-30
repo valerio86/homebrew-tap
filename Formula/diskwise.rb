@@ -6,23 +6,23 @@ class Diskwise < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/valerio86/diskwise/releases/download/v0.2.1/diskwise-aarch64-apple-darwin.tar.gz"
-      sha256 "8f066478b026dd77b90657c28557ff25673be9e06088ad53a6ce77a180d48f08"
+      url "https://github.com/valerio86/diskwise/releases/download/v0.2.2/diskwise-aarch64-apple-darwin.tar.gz"
+      sha256 "d3b4729b2ace1b5f8fd58649e6cf28dc255f5583eca976c7898f9fe4a11c0fab"
     end
     on_intel do
-      url "https://github.com/valerio86/diskwise/releases/download/v0.2.1/diskwise-x86_64-apple-darwin.tar.gz"
-      sha256 "481df39d150a697bc5a8b3fdb06704c5b1a56f573ae3deeb74877ed7bbbbf81b"
+      url "https://github.com/valerio86/diskwise/releases/download/v0.2.2/diskwise-x86_64-apple-darwin.tar.gz"
+      sha256 "0314c0d9feaad802a69ece8e0cc1a0f83b4d9e20965902b93923fbe7d336a361"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/valerio86/diskwise/releases/download/v0.2.1/diskwise-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "dbe04a70fc666a022731bba2b91f75d700073c9ba16ee77555cb1055a4b193ab"
+      url "https://github.com/valerio86/diskwise/releases/download/v0.2.2/diskwise-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "856a3dd971a76f5c9bda4ab409d9e711a98ea61ec25a96a5774d616b8ceae4d1"
     end
     on_intel do
-      url "https://github.com/valerio86/diskwise/releases/download/v0.2.1/diskwise-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "86a4790af1eb6847e260ea17b79e6e078a05b74126e0715f380a3fdb1ecbb2ff"
+      url "https://github.com/valerio86/diskwise/releases/download/v0.2.2/diskwise-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "ca4e1504b04361bd61f4d784454602d771f33c8191fb4cd2c09e67202366a2f3"
     end
   end
 
